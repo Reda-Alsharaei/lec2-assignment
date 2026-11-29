@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="مشروع تطبيقي لمفاهيم jQuery والتخزين في المتصفح">
+  <title>مساحة الويب | الصفحة الرئيسية</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html"><span class="brand-mark">W</span><span>مساحة الويب</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="index.html">الرئيسية</a>
+        <a href="jquery.html">jQuery</a>
+        <a href="session.html">Session</a>
+        <a href="local.html">Local</a>
+        <a href="cookies.html">Cookies</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow">تطبيقات عملية في برمجة الويب</span>
+        <h1>كل فكرة صغيرة،<br><span class="gradient-text">تصنع تجربة أكبر.</span></h1>
+        <p>موقع تعليمي يجمع أربعة موضوعات أساسية من المحاضرة في مكان واحد، مع صفحة مستقلة وتجربة تفاعلية لكل موضوع.</p>
+        <a class="btn btn-primary" href="#topics">استكشفي التطبيقات <span>←</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="browser-card">
+          <div class="browser-top"><i></i><i></i><i></i><span>my-web-space.app</span></div>
+          <div class="browser-content">
+            <div class="mini-label">WELCOME</div>
+            <div class="mini-line wide"></div><div class="mini-line"></div>
+            <div class="mini-grid"><b></b><b></b><b></b></div>
+            <div class="mini-button"></div>
+          </div>
+        </div>
+        <div class="float-chip chip-a">✦ تفاعلي</div>
+        <div class="float-chip chip-b">⌘ منظم</div>
+      </div>
+    </section>
+
+    <section class="container intro-strip">
+      <div><span class="strip-icon">✧</span><div><strong>أربع تجارب</strong><small>كل موضوع في صفحة مستقلة</small></div></div>
+      <div><span class="strip-icon">◈</span><div><strong>تصميم موحّد</strong><small>ألوان هادئة وسهولة تنقّل</small></div></div>
+      <div><span class="strip-icon">⌁</span><div><strong>تطبيق مباشر</strong><small>جرّبي المفاهيم بنفسك</small></div></div>
+    </section>
+
+    <section class="container topics-section" id="topics">
+      <div class="section-heading">
+        <div><span class="eyebrow">محتويات الموقع</span><h2>اختاري موضوعًا وابدئي التجربة</h2></div>
+        <p>تصفحي البطاقات للوصول إلى كل تطبيق.</p>
+      </div>
+      <div class="topic-grid">
+        <a class="topic-card topic-purple" href="jquery.html">
+          <div class="topic-icon">JQ</div><span class="topic-number">01 / INTERACTION</span>
+          <h3>مكتبة jQuery</h3><p>المحددات، تغيير المحتوى، الأحداث، التأثيرات وإدارة العناصر.</p><span class="card-link">فتح التطبيق <b>←</b></span>
+        </a>
+        <a class="topic-card topic-peach" href="session.html">
+          <div class="topic-icon">S</div><span class="topic-number">02 / TEMPORARY</span>
+          <h3>Session Storage</h3><p>حفظ البيانات مؤقتًا داخل جلسة التبويب واستعادتها عند التحديث.</p><span class="card-link">فتح التطبيق <b>←</b></span>
+        </a>
+        <a class="topic-card topic-mint" href="local.html">
+          <div class="topic-icon">L</div><span class="topic-number">03 / PERSISTENT</span>
+          <h3>Local Storage</h3><p>إنشاء قائمة مهام وحفظها واسترجاعها حتى بعد إغلاق المتصفح.</p><span class="card-link">فتح التطبيق <b>←</b></span>
+        </a>
+        <a class="topic-card topic-blue" href="cookies.html">
+          <div class="topic-icon">C</div><span class="topic-number">04 / PREFERENCES</span>
+          <h3>Cookies</h3><p>حفظ تفضيلات المستخدم وقراءة الكوكيز وتعديلها وحذفها.</p><span class="card-link">فتح التطبيق <b>←</b></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="container note-panel">
+      <div class="note-symbol">✦</div><div><h3>تعلّمي بالتجربة</h3><p>استخدمي الأزرار والحقول في كل صفحة، ولاحظي كيف تتغير النتائج عند التفاعل مع التطبيق.</p></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">W</span><span>مساحة الويب</span></a><span>مشروع تطبيقي لمفاهيم تطوير الويب</span></div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

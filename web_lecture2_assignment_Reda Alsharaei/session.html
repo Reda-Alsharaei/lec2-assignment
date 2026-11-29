@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Session Storage | مساحة الويب</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav container">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>مساحة الويب</span></a><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    <div class="nav-links" id="navLinks"><a href="index.html">الرئيسية</a><a href="jquery.html">jQuery</a><a class="active" href="session.html">Session</a><a href="local.html">Local</a><a href="cookies.html">Cookies</a></div>
+  </nav></header>
+  <main class="container page-main">
+    <div class="page-heading"><a class="back-link" href="index.html">← العودة للرئيسية</a><span class="eyebrow">التطبيق الثاني · TEMPORARY STORAGE</span><h1>ذاكرة <span class="gradient-text">الجلسة</span></h1><p>اكتبي مسودة قصيرة، ثم حدّثي الصفحة. ستعود بياناتك ما دامت جلسة التبويب مستمرة.</p></div>
+    <section class="storage-layout">
+      <div class="storage-main demo-section">
+        <div class="demo-title"><span class="section-index">01</span><div><h2>مسودتي المؤقتة</h2><p>تُحفظ البيانات تلقائيًا أثناء الكتابة في sessionStorage.</p></div></div>
+        <div class="demo-surface">
+          <label class="field-label" for="sessionName">الاسم</label><input class="field" id="sessionName" type="text" placeholder="اكتبي اسمك">
+          <label class="field-label" for="sessionNotes">ملاحظاتي</label><textarea class="field textarea" id="sessionNotes" rows="5" placeholder="اكتبي ملاحظاتك هنا..."></textarea>
+          <div class="button-row"><button class="btn btn-primary" id="clearSession">إنهاء الجلسة ومسح البيانات</button><button class="btn btn-soft-purple" id="refreshHint">كيف أختبر الحفظ؟</button></div>
+          <p class="helper-text" id="sessionStatus" aria-live="polite">المسودة جاهزة. ستُحفظ تلقائيًا أثناء الكتابة.</p>
+        </div>
+      </div>
+      <aside class="info-card">
+        <div class="info-icon">◷</div><span class="eyebrow">عداد التبويب</span><div class="counter" id="sessionCounter">1</div><h3>مرات فتح الصفحة</h3><p>يزداد العداد عند تحديث الصفحة في التبويب نفسه.</p>
+        <div class="tip-box"><strong>تذكّري</strong><span>تخزين الجلسة مؤقت، وينتهي عند إغلاق التبويب أو نافذة التصفح التي أنشأت الجلسة.</span></div>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">W</span><span>مساحة الويب</span></a><span>تطبيق Session Storage</span></div></footer>
+  <script src="js/main.js"></script><script src="js/session-page.js"></script>
+</body>
+</html>

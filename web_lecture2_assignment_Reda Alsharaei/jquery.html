@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>jQuery | مساحة الويب</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav container">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>مساحة الويب</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    <div class="nav-links" id="navLinks"><a href="index.html">الرئيسية</a><a class="active" href="jquery.html">jQuery</a><a href="session.html">Session</a><a href="local.html">Local</a><a href="cookies.html">Cookies</a></div>
+  </nav></header>
+  <main class="container page-main">
+    <div class="page-heading"><a class="back-link" href="index.html">← العودة للرئيسية</a><span class="eyebrow">التطبيق الأول · INTERACTION</span><h1>تجربة <span class="gradient-text">jQuery</span></h1><p>اختاري عنصرًا من الصفحة، ثم شاهدي كيف تنفّذ jQuery التغيير أو التأثير المطلوب.</p></div>
+
+    <section class="demo-section">
+      <div class="demo-title"><span class="section-index">01</span><div><h2>المحددات وتغيير المحتوى</h2><p>جرّبي تغيير النص وإضافة HTML وتعديل التنسيق.</p></div></div>
+      <div class="demo-surface">
+        <p class="sample-text" id="sampleText">أهلًا بكِ! هذا النص قابل للتغيير باستخدام jQuery.</p>
+        <div class="button-row">
+          <button class="btn btn-primary" id="textAction">تغيير النص</button>
+          <button class="btn btn-soft-purple" id="htmlAction">إضافة HTML</button>
+          <button class="btn btn-soft-mint" id="classAction">تبديل التنسيق</button>
+          <button class="btn btn-soft-peach" id="cssAction">تغيير اللون</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="demo-section">
+      <div class="demo-title"><span class="section-index">02</span><div><h2>التأثيرات والحركة</h2><p>إخفاء وإظهار الصندوق مع تأثيرات بصرية مختلفة.</p></div></div>
+      <div class="demo-surface">
+        <div class="button-row">
+          <button class="btn btn-primary" id="hideAction">إخفاء</button><button class="btn btn-soft-purple" id="showAction">إظهار</button>
+          <button class="btn btn-soft-mint" id="fadeAction">تلاشي</button><button class="btn btn-soft-peach" id="slideAction">انزلاق</button>
+        </div>
+        <div class="effect-box" id="effectBox"><span>✦</span><strong>أنا صندوق التأثيرات</strong><small>راقبي طريقة ظهوري واختفائي.</small></div>
+      </div>
+    </section>
+
+    <section class="demo-section">
+      <div class="demo-title"><span class="section-index">03</span><div><h2>الأحداث وحقول الإدخال</h2><p>تتغير المعاينة فور الكتابة، ويتغير لون الحقل عند التركيز والخروج منه.</p></div></div>
+      <div class="demo-surface">
+        <label class="field-label" for="liveName">اكتبي اسمك</label><input class="field" id="liveName" type="text" placeholder="اسمك يظهر هنا مباشرة...">
+        <div class="preview-box"><span>المعاينة الفورية</span><strong id="liveResult">بانتظار الكتابة...</strong></div>
+      </div>
+    </section>
+
+    <section class="demo-section">
+      <div class="demo-title"><span class="section-index">04</span><div><h2>إضافة العناصر وحذفها</h2><p>أضيفي أسماء إلى القائمة واحذفي أي عنصر عند الحاجة.</p></div></div>
+      <div class="demo-surface">
+        <div class="input-action"><input class="field" id="newMember" type="text" placeholder="اكتبي اسمًا جديدًا"><button class="btn btn-primary" id="addMember">إضافة إلى القائمة +</button></div>
+        <ul class="member-list" id="memberList">
+          <li><span>أحمد علي</span><button class="delete-member" type="button">حذف</button></li>
+          <li><span>سارة محمد</span><button class="delete-member" type="button">حذف</button></li>
+        </ul>
+        <p class="helper-text" id="memberMessage" aria-live="polite">يمكنك إضافة أسماء جديدة إلى القائمة.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">W</span><span>مساحة الويب</span></a><span>تطبيق jQuery التفاعلي</span></div></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script><script src="js/jquery-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Storage | مساحة الويب</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav container">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>مساحة الويب</span></a><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    <div class="nav-links" id="navLinks"><a href="index.html">الرئيسية</a><a href="jquery.html">jQuery</a><a href="session.html">Session</a><a class="active" href="local.html">Local</a><a href="cookies.html">Cookies</a></div>
+  </nav></header>
+  <main class="container page-main">
+    <div class="page-heading"><a class="back-link" href="index.html">← العودة للرئيسية</a><span class="eyebrow">التطبيق الثالث · PERSISTENT STORAGE</span><h1>قائمة <span class="gradient-text">إنجازاتي</span></h1><p>نظّمي مهامك اليومية واحفظيها في المتصفح لتبقى موجودة حتى بعد إغلاقه.</p></div>
+    <section class="task-layout">
+      <div class="task-card">
+        <div class="task-card-head"><div><span class="eyebrow">MY DAILY LIST</span><h2>مهامي القادمة</h2></div><span class="task-spark">✦</span></div>
+        <form class="input-action" id="taskForm"><input class="field" id="taskEntry" type="text" placeholder="ما المهمة التي تريدين إنجازها؟" autocomplete="off"><button class="btn btn-primary" type="submit">إضافة +</button></form>
+        <div class="task-summary"><span id="taskCount">0 مهام</span><span id="taskProgress">ابدئي بإضافة مهمة</span></div>
+        <ul class="task-list" id="taskItems"></ul>
+        <div class="empty-state" id="emptyTasks"><span>☁</span><strong>قائمتك فارغة حاليًا</strong><small>أضيفي أول مهمة وابدئي الإنجاز.</small></div>
+        <div class="task-footer"><span>✧ محفوظة تلقائيًا على هذا المتصفح</span><button class="text-button" id="clearTasks">مسح جميع المهام</button></div>
+      </div>
+      <aside class="info-card local-info"><div class="info-icon">∞</div><span class="eyebrow">تذكير</span><h3>تخزين طويل الأمد</h3><p>تُحفظ المهام باستخدام localStorage، ويمكن استرجاعها عند زيارة الصفحة مرة أخرى من المتصفح نفسه.</p><div class="tip-box"><strong>معلومة</strong><span>يمكن حذف البيانات يدويًا من زر مسح جميع المهام.</span></div></aside>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">W</span><span>مساحة الويب</span></a><span>تطبيق Local Storage</span></div></footer>
+  <script src="js/main.js"></script><script src="js/local-page.js"></script>
+</body>
+</html>
